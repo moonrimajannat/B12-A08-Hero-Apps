@@ -1,14 +1,16 @@
 import React from "react";
 import { FaDownload, FaStar } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
-import forest from "/assets/forest.webp";
-import smplan from "/assets/smplan.webp";
-import flip from "/assets/flip.webp";
-import pomocat from "/assets/pomocat.webp";
-import timeplanner from "/assets/timeplanner.webp";
-import morningHabits from "/assets/morning-habits.webp";
-import focusPlant from "/assets/focusPlant.png";
-import alarmy from "/assets/alarmy.png";
+import forest from "../../../assets/forest.webp";
+import smplan from "../../../assets/smplan.webp";
+import flip from "../../../assets/flip.webp";
+import pomocat from "../../../assets/pomocat.webp";
+import timeplanner from "../../../assets/timeplanner.webp";
+import morningHabits from "../../../assets/morning-habits.webp";
+import focusPlant from "../../../assets/focusPlant.png";
+import alarmy from "../../../assets/alarmy.png";
+
 const appsData = [
   {
     id: 1,
@@ -20,13 +22,6 @@ const appsData = [
     reviews: 12500,
     ratingAvg: 4.8,
     downloads: 9000000,
-    ratings: [
-      { name: "1 star", count: 250 },
-      { name: "2 star", count: 400 },
-      { name: "3 star", count: 1200 },
-      { name: "4 star", count: 3200 },
-      { name: "5 star", count: 9450 },
-    ],
   },
   {
     id: 2,
@@ -39,13 +34,6 @@ const appsData = [
     reviews: 8500,
     ratingAvg: 4.6,
     downloads: 9000000,
-    ratings: [
-      { name: "1 star", count: 100 },
-      { name: "2 star", count: 200 },
-      { name: "3 star", count: 800 },
-      { name: "4 star", count: 2500 },
-      { name: "5 star", count: 4900 },
-    ],
   },
   {
     id: 3,
@@ -58,13 +46,6 @@ const appsData = [
     reviews: 11000,
     ratingAvg: 4.7,
     downloads: 9000000,
-    ratings: [
-      { name: "1 star", count: 300 },
-      { name: "2 star", count: 400 },
-      { name: "3 star", count: 900 },
-      { name: "4 star", count: 2800 },
-      { name: "5 star", count: 6600 },
-    ],
   },
   {
     id: 4,
@@ -77,13 +58,6 @@ const appsData = [
     reviews: 9600,
     ratingAvg: 4.9,
     downloads: 9000000,
-    ratings: [
-      { name: "1 star", count: 200 },
-      { name: "2 star", count: 300 },
-      { name: "3 star", count: 600 },
-      { name: "4 star", count: 2100 },
-      { name: "5 star", count: 6400 },
-    ],
   },
   {
     id: 5,
@@ -96,13 +70,6 @@ const appsData = [
     reviews: 7200,
     ratingAvg: 4.5,
     downloads: 9000000,
-    ratings: [
-      { name: "1 star", count: 300 },
-      { name: "2 star", count: 500 },
-      { name: "3 star", count: 900 },
-      { name: "4 star", count: 2300 },
-      { name: "5 star", count: 4200 },
-    ],
   },
   {
     id: 6,
@@ -115,13 +82,6 @@ const appsData = [
     reviews: 6300,
     ratingAvg: 4.4,
     downloads: 9000000,
-    ratings: [
-      { name: "1 star", count: 400 },
-      { name: "2 star", count: 600 },
-      { name: "3 star", count: 1000 },
-      { name: "4 star", count: 2100 },
-      { name: "5 star", count: 3200 },
-    ],
   },
   {
     id: 7,
@@ -134,13 +94,6 @@ const appsData = [
     reviews: 9400,
     ratingAvg: 4.8,
     downloads: 9000000,
-    ratings: [
-      { name: "1 star", count: 300 },
-      { name: "2 star", count: 400 },
-      { name: "3 star", count: 700 },
-      { name: "4 star", count: 2100 },
-      { name: "5 star", count: 5900 },
-    ],
   },
   {
     id: 8,
@@ -153,41 +106,47 @@ const appsData = [
     reviews: 15000,
     ratingAvg: 4.9,
     downloads: 9000000,
-    ratings: [
-      { name: "1 star", count: 200 },
-      { name: "2 star", count: 300 },
-      { name: "3 star", count: 800 },
-      { name: "4 star", count: 2600 },
-      { name: "5 star", count: 9100 },
-    ],
   },
 ];
 
 const Picture = () => {
   return (
-    <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-4">
-      {appsData.map((app) => (
-        <div
-          key={app.id}
-          className="border border-gray-300 rounded-xl p-2 text-left hover:shadow-md transition bg-white"
-        >
-          <img
-            src={app.image}
-            alt={app.title}
-            className="w-full h-40 object-cover rounded-lg mb-2"
-          />
-          <p className="text-sm font-semibold text-gray-800 truncate">{app.title}</p>
-          <div className="flex justify-between text-xs text-gray-500 mt-1">
-            <span className="flex items-center gap-1 text-green-600">
-              <FaDownload size={10} /> {(app.downloads / 1000000).toFixed(0)}M
-            </span>
-            <span className="flex items-center gap-1 text-orange-500">
-              <FaStar size={10} /> {app.ratingAvg.toFixed(1)}
-            </span>
-          </div>
-        </div>
-      ))}
-    </div>
+    <div>
+      <div className="text-center">
+        <h1 className="text-4xl font-bold mt-1">Trending Apps</h1>
+        <h1 className="text-gray-800 mt-3">
+          Explore All Trending Apps on the Market developed by us
+        </h1>
+      </div>
+
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-4 hover-shadow mt-3">
+        {appsData.map((app) => (
+          <Link key={app.id} to={`/AppDetails/${app.id}`}>
+            <div className="border border-gray-300 rounded-xl p-4 text-left hover:shadow-lg transition bg-white">
+              <img
+                src={app.image}
+                alt={app.title}
+                className="w-full h-45 object-cover rounded-lg mb-2"
+              />
+              <p className="text-sm font-semibold text-gray-800 truncate">{app.title}</p>
+              <div className="flex justify-between text-xs text-gray-500 mt-1">
+                <span className="flex items-center gap-1 text-green-600">
+                  <FaDownload size={10} /> {(app.downloads / 1000000).toFixed(0)}M
+                </span>
+                <span className="flex items-center gap-1 text-orange-500">
+                  <FaStar size={10} /> {app.ratingAvg.toFixed(1)}
+                </span>
+              </div>
+            </div>
+          </Link>
+        ))}
+      </div>
+     <div className="flex justify-center mt-4">
+  <a className="btn btn-lg bg-gradient-to-r from-purple-700 to-indigo-700 text-white border-none flex items-center gap-2 px-10">
+    Show All
+  </a>
+</div>
+</div>
   );
 };
 
