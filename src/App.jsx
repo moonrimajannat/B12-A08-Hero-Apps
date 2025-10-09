@@ -1,12 +1,17 @@
+import React from "react";
 
 
 function App() {
- 
   return (
     <>
-<h1>Hello</h1>
+    <Routes>
+  <Route path="/" element={<Home />} />
+  <Route path="/apps" element={<Apps />} />
+  <Route path="/installation" element={<Installation />} />
+</Routes>
+
     </>
-  )
+  );
 }
 
-export default App
+export default App;

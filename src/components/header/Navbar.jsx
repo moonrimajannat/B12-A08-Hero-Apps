@@ -1,10 +1,98 @@
-import React from 'react'
+import React from "react";
+import { NavLink } from "react-router-dom";
+import logo from "../../assets/logo.png"; 
+import { FaGithub } from "react-icons/fa";
 
-export const Navbar = () => {
+const Navbar = () => {
+  const links = (
+    <>
+      <li>
+        <NavLink
+          to="/"
+          className={({ isActive }) =>
+            `m-2 ${isActive ? "text-purple-600 font-semibold underline" : ""}`
+          }
+        >
+          Home
+        </NavLink>
+      </li>
+      <li>
+        <NavLink
+          to="/apps"
+          className={({ isActive }) =>
+            `m-2 ${isActive ? "text-purple-600 font-semibold underline" : ""}`
+          }
+        >
+          Apps
+        </NavLink>
+      </li>
+      <li>
+        <NavLink
+          to="/installation"
+          className={({ isActive }) =>
+            `m-2 ${isActive ? "text-purple-600 font-semibold underline" : ""}`
+          }
+        >
+          Installation
+        </NavLink>
+      </li>
+    </>
+  );
+
   return (
-    <div>
-        <h1>Navbar Section</h1>
+    <div className="navbar bg-base-100 shadow-sm px-8">
+      <div className="navbar-start">
+        <div className="dropdown">
+          <div
+            tabIndex={0}
+            role="button"
+            className="btn btn-ghost lg:hidden"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              className="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="M4 6h16M4 12h8m-8 6h16"
+              />
+            </svg>
+          </div>
+          <ul
+            tabIndex={0}
+            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+          >
+            {links}
+          </ul>
         </div>
-  )
+        <NavLink to="/" className="flex items-center gap-2">
+          <img src={logo} alt="Hero Logo" className="w-6 h-6" />
+          <span className="font-bold text-purple-600 text-lg">HERO.IO</span>
+        </NavLink>
+      </div>
+
+      <div className="navbar-center hidden lg:flex">
+        <ul className="menu menu-horizontal px-1">{links}</ul>
+      </div>
+
+      <div className="navbar-end">
+        <a
+          href="https://github.com/yourusername"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn bg-gradient-to-r from-purple-500 to-indigo-500 text-white border-none flex items-center gap-2"
+        >
+          <FaGithub size={20} />
+          Contribute
+        </a>
+      </div>
+    </div>
+  );
 };
+
 export default Navbar;

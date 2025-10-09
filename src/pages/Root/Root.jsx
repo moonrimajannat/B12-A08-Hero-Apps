@@ -4,7 +4,7 @@ import { Outlet } from 'react-router';
 import Footer from '../../components/header/Footer/Footer'; 
 export const Root = () => {
   return (
-    <div>
+    <div className='max-w-6xl mx-auto'>
         <Navbar></Navbar>
         <Outlet></Outlet>
         <Footer></Footer>

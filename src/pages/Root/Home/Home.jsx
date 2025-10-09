@@ -1,8 +1,11 @@
 import React from 'react'
+import Banner from '../../../components/header/Banner/Banner';
+import Picture from '../Pictures/Picture';
 const Home = () => {
   return (
     <div>
-        <h1>Home bar</h1>
+        <Banner></Banner>
+        <Picture></Picture>
     </div>
   );
 };
