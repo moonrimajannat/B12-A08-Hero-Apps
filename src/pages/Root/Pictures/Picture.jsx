@@ -1,95 +1,166 @@
 import React from "react";
 import { FaDownload, FaStar } from "react-icons/fa";
 
+import forest from "/assets/forest.webp";
+import smplan from "/assets/smplan.webp";
+import flip from "/assets/flip.webp";
+import pomocat from "/assets/pomocat.webp";
+import timeplanner from "/assets/timeplanner.webp";
+import morningHabits from "/assets/morning-habits.webp";
+import focusPlant from "/assets/focusPlant.png";
+import alarmy from "/assets/alarmy.png";
 const appsData = [
   {
-    image: "https://cdn-icons-png.flaticon.com/512/733/733609.png",
-    title: "Forest: Focus For Productivity",
-    companyName: "Forest Inc.",
     id: 1,
-    description: "A productivity app that helps you stay focused by planting virtual trees.",
-    size: 50,
-    reviews: 1200,
+    image: forest,
+    title: "Forest: Focus For Productivity",
+    companyName: "Seekr Technologies",
+    description: "Stay focused by planting virtual trees that grow while you work.",
+    size: 35,
+    reviews: 12500,
     ratingAvg: 4.8,
-    downloads: 5000000,
+    downloads: 9000000,
+    ratings: [
+      { name: "1 star", count: 250 },
+      { name: "2 star", count: 400 },
+      { name: "3 star", count: 1200 },
+      { name: "4 star", count: 3200 },
+      { name: "5 star", count: 9450 },
+    ],
   },
   {
-    image: "https://cdn-icons-png.flaticon.com/512/888/888879.png",
-    title: "Todoist: Task Manager",
-    companyName: "Todoist",
     id: 2,
-    description: "Manage tasks efficiently.",
-    size: 45,
-    reviews: 1500,
-    ratingAvg: 4.7,
-    downloads: 7000000,
-  },
-  {
-    image: "https://cdn-icons-png.flaticon.com/512/888/888857.png",
-    title: "Evernote: Note Organizer",
-    companyName: "Evernote Corporation",
-    id: 3,
-    description: "Capture, organize, and share notes from anywhere.",
-    size: 80,
-    reviews: 1800,
-    ratingAvg: 4.4,
-    downloads: 7000000,
-  },
-  {
-    image: "https://cdn-icons-png.flaticon.com/512/888/888834.png",
-    title: "Trello: Organize Anything",
-    companyName: "Atlassian",
-    id: 4,
-    description: "A collaboration tool that organizes your projects into boards.",
-    size: 70,
-    reviews: 2000,
-    ratingAvg: 4.8,
-    downloads: 8000000,
-  },
-  {
-    image: "https://cdn-icons-png.flaticon.com/512/888/888868.png",
-    title: "Habitica: Gamify Your Tasks",
-    companyName: "Habitica Inc.",
-    id: 5,
-    description: "A habit-building and productivity app that uses gamification.",
-    size: 60,
-    reviews: 1500,
+    image: smplan,
+    title: "SmPlan: ToDo List With Reminder",
+    companyName: "NextMind Labs",
+    description:
+      "Organize tasks efficiently with smart reminders and daily planning tools.",
+    size: 28,
+    reviews: 8500,
     ratingAvg: 4.6,
-    downloads: 6000000,
+    downloads: 9000000,
+    ratings: [
+      { name: "1 star", count: 100 },
+      { name: "2 star", count: 200 },
+      { name: "3 star", count: 800 },
+      { name: "4 star", count: 2500 },
+      { name: "5 star", count: 4900 },
+    ],
   },
   {
-    image: "https://cdn-icons-png.flaticon.com/512/888/888847.png",
-    title: "Google Keep: Notes & Lists",
-    companyName: "Google LLC",
-    id: 6,
-    description: "A note-taking app that lets you capture ideas and lists.",
-    size: 50,
-    reviews: 2200,
+    id: 3,
+    image: flip,
+    title: "FLIP - Focus Timer For Study",
+    companyName: "Flip Dev Studio",
+    description:
+      "Boost concentration and track study time effectively with Pomodoro sessions.",
+    size: 42,
+    reviews: 11000,
     ratingAvg: 4.7,
     downloads: 9000000,
+    ratings: [
+      { name: "1 star", count: 300 },
+      { name: "2 star", count: 400 },
+      { name: "3 star", count: 900 },
+      { name: "4 star", count: 2800 },
+      { name: "5 star", count: 6600 },
+    ],
   },
   {
-    image: "https://cdn-icons-png.flaticon.com/512/888/888841.png",
-    title: "Asana: Work Management",
-    companyName: "Asana Inc.",
-    id: 7,
-    description: "Manage projects and tasks collaboratively.",
-    size: 65,
-    reviews: 900,
+    id: 4,
+    image: pomocat,
+    title: "Pomocat – Cute Pomodoro Timer",
+    companyName: "CatWorks Inc.",
+    description:
+      "Cute cat animations to keep you productive with timed focus sessions.",
+    size: 30,
+    reviews: 9600,
+    ratingAvg: 4.9,
+    downloads: 9000000,
+    ratings: [
+      { name: "1 star", count: 200 },
+      { name: "2 star", count: 300 },
+      { name: "3 star", count: 600 },
+      { name: "4 star", count: 2100 },
+      { name: "5 star", count: 6400 },
+    ],
+  },
+  {
+    id: 5,
+    image: timeplanner,
+    title: "Time Planner: Schedule & Tasks",
+    companyName: "Planify Ltd.",
+    description:
+      "Advanced scheduling and productivity planner with cloud sync support.",
+    size: 33,
+    reviews: 7200,
     ratingAvg: 4.5,
-    downloads: 4500000,
+    downloads: 9000000,
+    ratings: [
+      { name: "1 star", count: 300 },
+      { name: "2 star", count: 500 },
+      { name: "3 star", count: 900 },
+      { name: "4 star", count: 2300 },
+      { name: "5 star", count: 4200 },
+    ],
   },
   {
-    image: "https://cdn-icons-png.flaticon.com/512/888/888846.png",
-    title: "Notion: Notes, Tasks, Wiki",
-    companyName: "Notion Labs",
+    id: 6,
+    image: morningHabits,
+    title: "Morning Habits – Daily Routine",
+    companyName: "Habitify Apps",
+    description:
+      "Track your morning routines and build healthy daily habits effortlessly.",
+    size: 25,
+    reviews: 6300,
+    ratingAvg: 4.4,
+    downloads: 9000000,
+    ratings: [
+      { name: "1 star", count: 400 },
+      { name: "2 star", count: 600 },
+      { name: "3 star", count: 1000 },
+      { name: "4 star", count: 2100 },
+      { name: "5 star", count: 3200 },
+    ],
+  },
+  {
+    id: 7,
+    image: focusPlant,
+    title: "Focus Plant: Pomodoro Forest",
+    companyName: "PIXIO Apps",
+    description:
+      "Turn your focus sessions into a beautiful virtual forest that grows with you.",
+    size: 40,
+    reviews: 9400,
+    ratingAvg: 4.8,
+    downloads: 9000000,
+    ratings: [
+      { name: "1 star", count: 300 },
+      { name: "2 star", count: 400 },
+      { name: "3 star", count: 700 },
+      { name: "4 star", count: 2100 },
+      { name: "5 star", count: 5900 },
+    ],
+  },
+  {
     id: 8,
-    description: "All-in-one workspace for notes, tasks, wikis, and databases.",
-    size: 75,
-    reviews: 1400,
-    ratingAvg: 4.6,
-    downloads: 6000000,
-  }
+    image: alarmy,
+    title: "Alarmy – Alarm Clock & Sleep",
+    companyName: "Delight Room Co.",
+    description:
+      "A smart alarm clock that helps you wake up fresh and stay focused all day.",
+    size: 38,
+    reviews: 15000,
+    ratingAvg: 4.9,
+    downloads: 9000000,
+    ratings: [
+      { name: "1 star", count: 200 },
+      { name: "2 star", count: 300 },
+      { name: "3 star", count: 800 },
+      { name: "4 star", count: 2600 },
+      { name: "5 star", count: 9100 },
+    ],
+  },
 ];
 
 const Picture = () => {
@@ -98,7 +169,7 @@ const Picture = () => {
       {appsData.map((app) => (
         <div
           key={app.id}
-          className="border border-gray-300 rounded-xl p-2 text-left hover:shadow-md transition"
+          className="border border-gray-300 rounded-xl p-2 text-left hover:shadow-md transition bg-white"
         >
           <img
             src={app.image}
