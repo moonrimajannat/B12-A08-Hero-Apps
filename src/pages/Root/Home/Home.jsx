@@ -8,8 +8,6 @@ const Home = () => {
       <div className="flex justify-center items-center">
         <Banner />
       </div>
-
-      {/* Picture Section */}
       <Picture />
     </div>
   );

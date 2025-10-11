@@ -1,6 +1,6 @@
 import React from "react";
 import { FaDownload, FaStar } from "react-icons/fa";
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 
 import forest from "../../../assets/forest.webp";
 import smplan from "../../../assets/smplan.webp";
@@ -114,14 +114,14 @@ const Picture = () => {
     <div>
       <div className="text-center">
         <h1 className="text-4xl font-bold mt-1">Trending Apps</h1>
-        <h1 className="text-gray-800 mt-3">
+        <h1 className="text-gray-500 mt-3">
           Explore All Trending Apps on the Market developed by us
         </h1>
       </div>
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-4 hover-shadow mt-3">
         {appsData.map((app) => (
-          <Link key={app.id} to={`/AppDetails/${app.id}`}>
+          <NavLink key={app.id} to={`/app/${app.id}`}>
             <div className="border border-gray-300 rounded-xl p-4 text-left hover:shadow-lg transition bg-white">
               <img
                 src={app.image}
@@ -138,13 +138,17 @@ const Picture = () => {
                 </span>
               </div>
             </div>
-          </Link>
+          </NavLink>
         ))}
       </div>
      <div className="flex justify-center mt-4">
-  <a className="btn btn-lg bg-gradient-to-r from-purple-700 to-indigo-700 text-white border-none flex items-center gap-2 px-10">
-    Show All
-  </a>
+  <NavLink
+  to="/allapps"
+  className="btn btn-lg bg-gradient-to-r from-purple-700 to-indigo-700 text-white border-none flex items-center gap-2 px-10 mb-8"
+>
+  Show All
+</NavLink>
+
 </div>
 </div>
   );

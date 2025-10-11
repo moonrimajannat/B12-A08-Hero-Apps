@@ -1,11 +1,10 @@
 import React from "react";
-import heroimage from "../../../assets/hero.png"; // Uploaded hero image
+import heroimage from "../../../assets/hero.png"; 
 
 const Banner = () => {
   return (
     <div className="bg-base-100 flex flex-col items-center justify-center px-6 lg:px-14 py-10 text-center">
       
-      {/* Hero Heading */}
       <div>
         <div className="text-3xl lg:text-6xl font-bold leading-tight">
           <h1>We Build </h1>
@@ -18,8 +17,6 @@ const Banner = () => {
           Our goal is to turn your ideas into digital experiences that truly make an impact.
         </p>
       </div>
-
-      {/* App Store Buttons */}
       <div className="flex flex-col sm:flex-row gap-4 justify-center mt-6">
         <a
           href="https://play.google.com/store"

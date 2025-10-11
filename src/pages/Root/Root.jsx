@@ -2,12 +2,15 @@ import React from 'react'
 import Navbar from '../../components/header/Navbar';
 import { Outlet } from 'react-router';
 import Footer from '../../components/header/Footer/Footer'; 
-export const Root = () => {
+ const Root = () => {
   return (
     <div className='max-w-6xl mx-auto'>
         <Navbar></Navbar>
-        <Outlet></Outlet>
+        <main>
+          <Outlet></Outlet>
+        </main>
         <Footer></Footer>
     </div>
   );
 };
+export default Root;
