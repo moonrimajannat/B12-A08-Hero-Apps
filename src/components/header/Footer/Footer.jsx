@@ -16,17 +16,21 @@ const Footer = () => {
               href="#"
               className="w-4 h-4 flex items-center justify-center rounded-full bg-white text-black hover:bg-blue-500 hover:text-white transition"
             >
+              < FaXTwitter />
+            
             </a>
             <a
               href="#"
               className="w-4 h-4 flex items-center justify-center rounded-full bg-white text-black hover:bg-blue-600 hover:text-white transition"
             >
+              <FaLinkedinIn />
             </a>
             <a
               href="#"
               className="w-4 h-4 flex items-center justify-center rounded-full bg-white text-black hover:bg-blue-700 hover:text-white transition"
             >
-              <FaFacebookF />
+              
+             <FaFacebookF />
             </a>
           </div>
         </div>
