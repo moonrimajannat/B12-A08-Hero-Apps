@@ -6,7 +6,7 @@ const Footer = () => {
     <footer className="bg-[#001B33] text-gray-300 py-2 border-t border-blue-500 mt-auto">
       <div className="container mx-auto px-14 flex flex-col md:flex-row justify-between items-center">
         <div className="flex items-center space-x-2 mb-2 md:mb-0">
-          <img src="/src/assets/logo.png" alt="Hero Logo" className="w-8 h-8" />
+          <img src="/assets/logo.png" alt="Hero Logo" className="w-8 h-8" />
           <h1 className="text-white font-semibold text-xs">HERO.IO</h1>
         </div>
         <div className=" mt-2">
